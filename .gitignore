@@ -1,0 +1,4 @@
+# 절대 GitHub에 올리면 안 되는 파일들
+.env
+credentials.json
+token.pickle
